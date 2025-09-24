@@ -1,0 +1,12 @@
+# Quartus-generated files
+*.qws
+db/
+incremental_db/
+output_files/
+simulation/
+*.qarlog
+*.qsf.bak
+*.qsf.pre
+c5_pin_model_dump.txt
+greybox_tmp/
+timing/
